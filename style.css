@@ -1,0 +1,51 @@
+body{
+    background: #fffefe;
+    color: #111117;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    width: 98%;
+    max-width: 800px;
+    margin: auto;
+    padding-bottom: 40px;
+}
+#logo-text{
+    font-size: 26px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: oblique;
+    font-weight: 500;
+    font-feature-settings: "blwf";
+}
+h2{
+    font-size: 16px;
+}
+h3{
+    color: #303041;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 22px;
+}
+.below-fold{
+    content-visibility: auto;
+    contain-intrinsic-size: auto 500px; 
+}
+.hidden{
+    display: none;
+}
+.read-more{
+    text-align: right;
+    padding-right: 20px;
+    text-decoration: underline;
+    cursor: pointer;
+    color: #0b0b69;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+main{
+    width: 95%;
+    max-width: 720px;
+    margin: auto;
+}
+.item{
+    border-bottom: double rgba(75, 0, 75, 0.252) 5px;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
