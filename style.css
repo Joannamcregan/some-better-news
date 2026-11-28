@@ -2,12 +2,52 @@ body{
     background: #fffefe;
     color: #111117;
     font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
 }
 header{
     width: 98%;
     max-width: 800px;
     margin: auto;
     padding-bottom: 40px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+header nav{
+    width: fit-content;
+    padding-top: 5px;
+}
+@media screen and (max-width: 600px) {
+  header nav{
+    display: none;
+  }
+  header.activated{
+    background: linear-gradient(rgba(1, 1, 170, 0.3), rgba(75, 0, 75, 0));
+  }
+  header.activated nav{
+    display: block;
+    padding-right: 20px;
+    text-align: center;
+  }
+  header.activated nav span{
+    display: block;
+    padding: 0px;
+  }
+  .borders-y{
+    border-top: double rgba(75, 0, 75, 0.252) 3px;
+    border-bottom: double rgba(75, 0, 75, 0.252) 3px;
+    border-left: none !important;
+    border-right: none !important;
+    padding: 10px 0px !important;
+  }
+}
+header nav span{
+    margin: 20px 0px;
+    padding: 0px 20px;
+}
+.borders-y{
+    border-left: double rgba(75, 0, 75, 0.252) 3px;
+    border-right: double rgba(75, 0, 75, 0.252) 3px;
 }
 #logo-text{
     font-size: 26px;
@@ -43,6 +83,7 @@ main{
     width: 95%;
     max-width: 720px;
     margin: auto;
+    padding: 10px;
 }
 .item{
     border-bottom: double rgba(75, 0, 75, 0.252) 5px;
