@@ -10,9 +10,10 @@ header{
     margin: auto;
     display: flex;
     justify-content: space-between;
-    padding: 10px 20px;
+    padding: 20px 20px;
+    box-sizing: border-box;
 }
-header nav{
+header .nav{
     width: fit-content;
     padding-top: 5px;
 }
@@ -22,41 +23,46 @@ header nav{
 @media screen and (max-width: 600px) {
     #hamburger-icon{
         display: block;
-        padding-right: 5px;
+        position: absolute;
+        top: 10px;
+        right: 10px;
     }
-    header nav{
+    header .nav{
         display: none;
     }
     header.activated{
         background: linear-gradient(rgba(1, 1, 170, 0.3) 85%, rgba(75, 0, 75, 0.1), rgba(75, 0, 75, 0));
+        width: 100% !important;
     }
-    header.activated nav{
+    header.activated .nav{
         display: block;
         padding: 20px 40px;
         text-align: center;
     }
-    header.activated nav span{
+    header.activated .nav button{
         display: block;
-        padding: 0px;
+        padding: 10px 0px;
     }
     #x-icon{
         position: absolute;
         top: 10px;
-        right: 5px;
+        right: 10px;
     }
-    .borders-y{
-        border-top: double rgba(75, 0, 75, 0.252) 3px;
-        border-bottom: double rgba(75, 0, 75, 0.252) 3px;
+    .borders-accented{
+        border-top: double rgba(75, 0, 75, 0.252) 3px !important;
+        border-bottom: double rgba(75, 0, 75, 0.252) 3px !important;
         border-left: none !important;
         border-right: none !important;
         padding: 10px 0px !important;
     }
 }
-header nav span{
-    margin: 20px 0px;
+header .nav button{
+    margin: 0px 0px;
     padding: 0px 20px;
+    border: solid transparent 0px;
+    background: transparent;
 }
-.borders-y{
+.nav button.borders-accented{
     border-left: double rgba(75, 0, 75, 0.252) 3px;
     border-right: double rgba(75, 0, 75, 0.252) 3px;
 }
@@ -95,6 +101,7 @@ main{
     max-width: 720px;
     margin: auto;
     padding: 10px 20px;
+    box-sizing: border-box;
 }
 .item{
     border-bottom: double rgba(75, 0, 75, 0.252) 5px;
