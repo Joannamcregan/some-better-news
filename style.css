@@ -1,6 +1,11 @@
 #to-top{
     position: fixed;
     bottom: 5px;
+    background-color: purple;
+    margin: 0px;
+    padding: 5px 20px;
+    text-align: center;
+    color: white;
 }
 #to-top.bottom-full{
     bottom: 0px !important;
