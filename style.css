@@ -1,3 +1,20 @@
+#to-top{
+    position: fixed;
+    bottom: 5px;
+}
+#to-top.bottom-full{
+    bottom: 0px !important;
+    right: 0px;
+    left: 0px;
+}
+#to-top.bottom-right{
+    bottom: 5px;
+    right: 10px;
+}
+#to-top.bottom-left{
+    bottom: 5px;
+    left: 10px;
+}
 body{
     background: #fffefe;
     color: #111117;

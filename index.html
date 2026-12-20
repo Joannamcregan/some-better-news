@@ -6,8 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Some Better News</title>
     <link rel="stylesheet" href="style.css" />
-    <!-- <link rel="images" href="img" /> -->
-    <!-- <link rel="icon" type="image/x-icon" href="./img/kids_can_learn_2.png"> -->
+    <link rel="images" href="img" />
+    <link rel="icon" type="image/x-icon" href="./img/sbn_icon.ico">
+    <script>
+        document.documentElement.dataset.path = window.location.pathname;
+        window.addEventListener('scroll', () => {
+            let url = new URL(window.location.href);
+            let color = url.searchParams.get('color');
+            let position = url.searchParams.get('position');
+            document.getElementById('to-top').style.backgroundColor = `#${color}`;
+            document.getElementById('to-top').classList.add(position);
+            url.searchParams.delete('color');
+            url.searchParams.delete('position');
+            history.replaceState(history.state, '', url.href);
+        }, { once: true });
+    </script>
   </head>
   <header>
     <span id="logo-text">Some <strong>Better News</strong></span>
@@ -61,6 +74,7 @@
                 </div>
             </div>
         </section>
+        <p id="to-top">to top</p>
         <section id="featured">
             <h2>Featured News</h2>
             <div class="item">
